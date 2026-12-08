@@ -62,13 +62,4 @@ Credit-Wise-Loan-Analysis/
 └── README.md
 ```
 
-## How to Run
-1. Clone or download this repository.
-2. Install the required Python libraries.
-3. Open the notebook in Jupyter Notebook or Jupyter Lab.
-4. Run the notebook cells sequentially.
 
-## Author
-Ankush Kumar
-
-Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
